@@ -1,0 +1,38 @@
+# ===== USER & SYSTEM FILES =====
+.bash*
+.profile
+.gitconfig
+.wget-hsts
+
+# ===== SSH & SECURITY =====
+.ssh/
+.kube/
+.aws/
+.gcp/
+.credentials/
+
+# ===== CONFIG & CACHE =====
+.config/
+.cache/
+.local/
+
+# ===== GO =====
+go/pkg/
+go/bin/
+go/kubernetes/   # do NOT push full k8s source
+
+# ===== KUBERNETES / KUBEEDGE BINARIES =====
+*.tar.gz
+*.zip
+keadm-*/
+kubeedge-*/
+
+# ===== NODE / PYTHON =====
+node_modules/
+__pycache__/
+*.pyc
+venv/
+
+# ===== LOGS =====
+*.log
+
